@@ -76,3 +76,6 @@ __enamlcache__/
 sandbox/
 .ropeproject/
 .ipynb_checkpoints/
+
+# convert_layout.py backups of pre-YAML pickled layouts
+*.layout.bak

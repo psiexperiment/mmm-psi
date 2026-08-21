@@ -1,0 +1,170 @@
+dock_layout:
+  items:
+  - dock_bars:
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: inear_calibration
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: abr_click_calibration.psd_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: abr_click_calibration.waveform_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: target
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
+      position: left
+      type: dockbar
+    floating: false
+    geometry:
+    - -1
+    - -1
+    - -1
+    - -1
+    item:
+      items:
+      - items:
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: experiment_status
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: acquisition
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: default.selector
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: hardware_settings
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: abr_click_calibration.result
+          type: item
+        orientation: vertical
+        sizes:
+        - 205
+        - 151
+        - 107
+        - 151
+        - 301
+        type: split
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: .EpochTimeContainer
+        type: item
+      orientation: horizontal
+      sizes:
+      - 505
+      - 557
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  - floating: true
+    geometry:
+    - 1007
+    - 19
+    - 776
+    - 325
+    linked: false
+    maximized: false
+    name: eeg_view_container
+    type: item
+  type: dock
+geometry:
+- 191
+- 31
+- 1123
+- 1038
+toolbars:
+  psi.base_controller.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 94
+    y: 22
+  target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 0
+    y: 22

@@ -1,0 +1,172 @@
+dock_layout:
+  items:
+  - dock_bars:
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: target
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
+      position: left
+      type: dockbar
+    floating: false
+    geometry:
+    - -1
+    - -1
+    - -1
+    - -1
+    item:
+      items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: eeg_view_container
+        type: item
+      - items:
+        - items:
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: experiment_status
+            type: item
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: acquisition
+            type: item
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: default.selector
+            type: item
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: hardware_settings
+            type: item
+          orientation: vertical
+          sizes:
+          - 184
+          - 135
+          - 97
+          - 135
+          type: split
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: .EpochTimeContainer
+          type: item
+        orientation: horizontal
+        sizes:
+        - 505
+        - 541
+        type: split
+      orientation: vertical
+      sizes:
+      - 334
+      - 566
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  - dock_bars: []
+    floating: true
+    geometry:
+    - 1216
+    - 81
+    - 629
+    - 775
+    item:
+      items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: monitor_inputs_view_time_plot_container
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: monitor_inputs_view_fft_plot_container
+        type: item
+      orientation: vertical
+      sizes:
+      - 269
+      - 464
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  type: dock
+geometry:
+- 171
+- 31
+- 1107
+- 1008
+toolbars:
+  psi.base_controller.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 94
+    y: 22
+  target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 0
+    y: 22

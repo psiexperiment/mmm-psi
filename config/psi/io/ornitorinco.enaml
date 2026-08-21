@@ -55,8 +55,8 @@ enamldef IOManifest(PluginManifest): manifest:
             weight = 1
 
             NIDAQHardwareAIChannel:
-                label = 'Grass P511'
-                name = 'amplifier_grass'
+                label = 'Amplifier 1'
+                name = 'amplifier_1'
                 channel = 'PXI1Slot7/ai0'
                 fs = 100e3
                 reference_clock = 'PXI_Clk10'
@@ -65,10 +65,11 @@ enamldef IOManifest(PluginManifest): manifest:
                 terminal_mode = 'pseudodifferential'
                 terminal_coupling = 'DC'
                 unit = 'V'
+                supported_devices = ['input_amplifier']
 
             NIDAQHardwareAIChannel:
-                label = 'AM Systems 1800 (ch. 2)'
-                name = 'amplifier_am1800_ch2'
+                label = 'Amplifier 2'
+                name = 'amplifier_2'
                 channel = 'PXI1Slot7/ai1'
                 fs = 100e3
                 reference_clock = 'PXI_Clk10'
@@ -77,6 +78,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 terminal_mode = 'pseudodifferential'
                 terminal_coupling = 'DC'
                 unit = 'V'
+                supported_devices = ['input_amplifier']
 
 
         ########################################################
@@ -100,6 +102,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 max_range = MAX_RANGE
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
+                supported_devices = ['starship']
 
             NIDAQHardwareAOChannel4461:
                 label = 'Starship A (secondary)'
@@ -111,6 +114,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 max_range = MAX_RANGE
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
+                supported_devices = ['starship']
 
             NIDAQHardwareAIChannel:
                 label = 'Starship A (microphone)'
@@ -122,6 +126,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
                 terminal_coupling = 'AC'
+                supported_devices = ['starship']
 
             NIDAQHardwareAIChannel:
                 label = 'Calibration microphone'
@@ -133,6 +138,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
                 terminal_coupling = 'AC'
+                supported_devices = ['measurement_microphone']
 
         NIDAQEngine:
             name = 'NI_audio_B'
@@ -152,6 +158,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 max_range = MAX_RANGE
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
+                supported_devices = ['starship']
 
             NIDAQHardwareAOChannel4461:
                 label = 'Starship B (secondary)'
@@ -163,6 +170,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 max_range = MAX_RANGE
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
+                supported_devices = ['starship']
 
             NIDAQHardwareAIChannel:
                 label = 'Output Monitor'
@@ -186,6 +194,7 @@ enamldef IOManifest(PluginManifest): manifest:
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
                 terminal_coupling = 'AC'
+                supported_devices = ['starship']
 
         NIDAQEngine:
             name = 'NI_aux'
@@ -218,3 +227,14 @@ enamldef IOManifest(PluginManifest): manifest:
                 Transform:
                     name = 'temperature'
                     function = mv_to_C
+
+            NIDAQHardwareAOChannel:
+                label = 'Speaker'
+                name = 'speaker_A'
+                supported_devices = ['speaker']
+                channel = 'PXI1Slot7/ao1'
+                fs = 100e3
+                reference_clock = 'PXI_Clk10'
+                expected_range = (-10, 10)
+                dtype = 'float64'
+                terminal_mode = 'pseudodifferential'

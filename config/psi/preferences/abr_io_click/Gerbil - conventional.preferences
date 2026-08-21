@@ -1,6 +1,6 @@
 abr_click_calibration.psd:
-  y_max: 160.0
-  y_min: 60.0
+  y_max: 52.4899634334891
+  y_min: -76.53918981203368
 abr_click_calibration.waveform:
   y_max: 160.0
   y_min: 60.0
@@ -28,9 +28,12 @@ context:
         rove: false
       click_polarity:
         rove: false
-        selected: alternating
+        selected: alt.
       rate:
         expression: '40'
+        rove: false
+      rate_jitter_ms:
+        expression: '0'
         rove: false
     digital_filter_settings:
       digital_filter:
@@ -68,5 +71,5 @@ eeg_view_vb:
   y_max: 0.2
   y_min: -0.2
 erp_waterfall_viewbox:
-  y_max: 5.0
-  y_min: -5.0
+  y_max: 4.94308701532043
+  y_min: -5.05691298467957

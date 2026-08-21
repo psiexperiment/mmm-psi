@@ -1,0 +1,61 @@
+context:
+  meta:
+    settings:
+    - target_click_level
+  parameters:
+    artifact_reject:
+      detrend_mode:
+        rove: false
+        selected: Do not
+      reject_mode:
+        rove: false
+        selected: absolute value
+      reject_threshold:
+        expression: '1.5'
+        rove: false
+    averaging:
+      averages:
+        expression: '512'
+        rove: false
+      click_duration:
+        expression: 100e-6
+        rove: false
+      click_polarity:
+        rove: false
+        selected: alt.
+      rate:
+        expression: '2'
+        rove: false
+      rate_jitter_ms:
+        expression: '100'
+        rove: false
+    digital_filter_settings:
+      digital_filter:
+        expression: 'True'
+        rove: false
+      digital_highpass:
+        expression: '2'
+        rove: false
+      digital_lowpass:
+        expression: '100'
+        rove: false
+    target:
+      target_click_level:
+        expression: '1'
+        rove: true
+  selectors:
+    default:
+      context_item_order:
+      - target_click_level
+      context_settings:
+        target_click_level:
+          end: 100.0
+          sequence_type: range
+          start: 20.0
+          step: 20.0
+eeg_view_vb:
+  y_max: 0.2
+  y_min: -0.2
+erp_waterfall_viewbox:
+  y_max: 5.0
+  y_min: -5.0
