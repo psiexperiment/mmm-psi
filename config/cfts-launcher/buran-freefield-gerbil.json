@@ -1,0 +1,106 @@
+{
+  "ear": "left",
+  "logging_level": "info",
+  "starship_config": {
+    "starship_A": {
+      "ear": "not used"
+    },
+    "starship_B": {
+      "ear": "not used"
+    }
+  },
+  "speaker_config": {
+    "speaker_A": {
+      "ear": "freefield"
+    }
+  },
+  "input_amp_config": {
+    "input_name": "amplifier_1",
+    "gain": 10000.0,
+    "freq_lb": 1,
+    "freq_ub": 3000
+  },
+  "standard_notes": [
+    "",
+    "pre-histology",
+    "pilot"
+  ],
+  "current_sequence_name": "",
+  "record_body_temperature": false,
+  "swap_outputs": false,
+  "experiment_sequence": [
+    {
+      "paradigm": "mlr_llr_io_click_freefield",
+      "preference": "gerbil - 60 to 100 dB SPL.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {
+        "starship_A_microphone": {
+          "plot_time": true,
+          "plot_fft": false,
+          "save": false
+        }
+      }
+    },
+    {
+      "paradigm": "mlr_llr_io_tone_freefield",
+      "preference": "gerbil - standard.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "abr_io_freefield",
+      "preference": "gerbil - standard.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "abr_io_click_freefield",
+      "preference": "Gerbil - conventional.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {}
+    }
+  ],
+  "monitor_sequence": [
+    {
+      "paradigm": "turntable_monitor",
+      "preference": "Mouse - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "monitor",
+      "preference": "Gerbil - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "mlr_llr_io_click_freefield",
+      "preference": "gerbil - check.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {
+        "starship_A_microphone": {
+          "plot_time": true,
+          "plot_fft": false,
+          "save": false
+        }
+      }
+    },
+    {
+      "paradigm": "abr_io_click_freefield",
+      "preference": "Gerbil - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    }
+  ],
+  "sequences": {}
+}

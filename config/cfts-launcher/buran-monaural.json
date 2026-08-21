@@ -3,21 +3,11 @@
   "logging_level": "info",
   "starship_config": {
     "A": {
-      "ear": "either",
-      "gain": 40,
-      "calibration": "MMM3"
+      "ear": "either"
     },
     "B": {
-      "ear": "not used",
-      "gain": 40,
-      "calibration": "MMM0"
+      "ear": "not used"
     }
-  },
-  "record_cal_mic": false,
-  "cal_mic_config": {
-    "gain": 20,
-    "starship": "A",
-    "microphone": "GRAS-40DP"
   },
   "input_amp_config": {
     "input_name": "grass",

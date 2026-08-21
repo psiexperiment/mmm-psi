@@ -1,0 +1,389 @@
+{
+  "ear": "right",
+  "logging_level": "info",
+  "starship_config": {
+    "starship_A": {
+      "ear": "right"
+    },
+    "starship_B": {
+      "ear": "left"
+    }
+  },
+  "input_amp_config": {
+    "input_name": "amplifier_1",
+    "gain": 10000.0,
+    "freq_lb": 1,
+    "freq_ub": 3000
+  },
+  "standard_notes": [
+    "",
+    "pre-histology",
+    "pilot"
+  ],
+  "current_sequence_name": "pre-MEMR assay (awake)",
+  "experiment_sequence": [
+    {
+      "paradigm": "inear_speaker_calibration_chirp",
+      "preference": "Gerbil - conventional.preferences",
+      "plugins": [
+        "psivideo"
+      ],
+      "mode_notes": {
+        "run": "head-fixed"
+      }
+    },
+    {
+      "paradigm": "dpoae_io",
+      "preference": "Gerbil - conventional (2800 to 32000 Hz).preferences",
+      "plugins": [
+        "microphone_fft_view",
+        "psivideo"
+      ],
+      "mode_notes": {
+        "run": "head-fixed"
+      }
+    },
+    {
+      "paradigm": "memr_interleaved_click",
+      "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+      "plugins": [
+        "memr_microphone_signal_view",
+        "psivideo"
+      ],
+      "mode_notes": {
+        "ipsi": "ipsi 4-45kHz",
+        "contra": "contra 4-45kHz"
+      }
+    },
+    {
+      "paradigm": "memr_interleaved_click",
+      "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+      "plugins": [
+        "memr_microphone_signal_view",
+        "psivideo"
+      ],
+      "mode_notes": {
+        "ipsi": "ipsi 22-45kHz",
+        "contra": "contra 22-45kHz"
+      }
+    },
+    {
+      "paradigm": "memr_sweep_click",
+      "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+      "plugins": [
+        "memr_microphone_signal_view",
+        "psivideo",
+        "memr_microphone_signal_fft_view"
+      ],
+      "mode_notes": {
+        "contra": "4-45kHz"
+      }
+    },
+    {
+      "paradigm": "memr_sweep_click",
+      "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+      "plugins": [
+        "memr_microphone_signal_view",
+        "psivideo",
+        "memr_microphone_signal_fft_view"
+      ],
+      "mode_notes": {
+        "contra": "22-45 kHz"
+      }
+    },
+    {
+      "paradigm": "dpgram",
+      "preference": "Gerbil - conventional (2800 to 32000 Hz).preferences",
+      "plugins": [
+        "microphone_fft_view",
+        "psivideo"
+      ],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "mlr_llr_io_click",
+      "preference": "Gerbil.preferences",
+      "plugins": [
+        "eeg_view",
+        "psivideo"
+      ],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "mlr_llr_io",
+      "preference": "Gerbil - 4 kHz.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "mlr_llr_io",
+      "preference": "Gerbil - 1 to 32 kHz - interleaved fast.preferences",
+      "plugins": [
+        "psivideo"
+      ],
+      "mode_notes": {}
+    }
+  ],
+  "monitor_sequence": [
+    {
+      "paradigm": "turntable_monitor",
+      "preference": "Mouse - conventional.preferences",
+      "plugins": [
+        "psivideo"
+      ],
+      "mode_notes": {
+        "run": ""
+      }
+    },
+    {
+      "paradigm": "inear_speaker_calibration_chirp",
+      "preference": "Mouse - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {
+        "run": ""
+      }
+    },
+    {
+      "paradigm": "dual_dpoae_io",
+      "preference": "Gerbil - 4 kHz check.preferences",
+      "plugins": [
+        "microphone_fft_view"
+      ],
+      "mode_notes": {
+        "binaural": ""
+      }
+    },
+    {
+      "paradigm": "memr_interleaved_click",
+      "preference": "Mouse - 4 to 45 kHz elicitor check.preferences",
+      "plugins": [
+        "memr_microphone_signal_view",
+        "psivideo"
+      ],
+      "mode_notes": {
+        "ipsi": "ipsi 4-45kHz",
+        "contra": "contra 4-45kHz"
+      }
+    },
+    {
+      "paradigm": "dpoae_io",
+      "preference": "Gerbil - 4 kHz check.preferences",
+      "plugins": [
+        "microphone_fft_view"
+      ],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "monitor",
+      "preference": "Gerbil - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {}
+    }
+  ],
+  "sequences": {
+    "pre-MEMR assay (awake)": [
+      {
+        "paradigm": "inear_speaker_calibration_chirp",
+        "preference": "Mouse - conventional.preferences",
+        "plugins": [
+          "psivideo"
+        ],
+        "mode_notes": {
+          "run": "head-fixed"
+        },
+        "mode": "run",
+        "ear": "left"
+      },
+      {
+        "paradigm": "inear_speaker_calibration_chirp",
+        "preference": "Mouse - conventional.preferences",
+        "plugins": [
+          "psivideo"
+        ],
+        "mode_notes": {
+          "run": "head-fixed"
+        },
+        "mode": "run",
+        "ear": "right"
+      },
+      {
+        "paradigm": "dpoae_io",
+        "preference": "Mouse - conventional (25msec).preferences",
+        "plugins": [
+          "microphone_fft_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "run": "head-fixed"
+        },
+        "mode": "run",
+        "ear": "right"
+      },
+      {
+        "paradigm": "dpoae_io",
+        "preference": "Mouse - conventional (25msec).preferences",
+        "plugins": [
+          "microphone_fft_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "run": "head-fixed"
+        },
+        "mode": "run",
+        "ear": "left"
+      }
+    ],
+    "MEMR assay (awake)": [
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "ipsi": "ipsi 4-45kHz"
+        },
+        "mode": "ipsi",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "contra 4-45kHz",
+          "ipsi": ""
+        },
+        "mode": "contra",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "",
+          "ipsi": "ipsi 22-45kHz"
+        },
+        "mode": "ipsi",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "contra 22-45kHz"
+        },
+        "mode": "contra",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_simultaneous_chirp",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "4-45kHz"
+        },
+        "mode": "contra",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_simultaneous_chirp",
+        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "22-45kHz"
+        },
+        "mode": "contra",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_sweep_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo",
+          "memr_microphone_signal_fft_view"
+        ],
+        "mode_notes": {
+          "contra": "4-45kHz"
+        },
+        "mode": "contra",
+        "ear": "left"
+      },
+      {
+        "paradigm": "memr_sweep_click",
+        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo",
+          "memr_microphone_signal_fft_view"
+        ],
+        "mode_notes": {
+          "contra": "22-45kHz"
+        },
+        "mode": "contra",
+        "ear": "left"
+      }
+    ],
+    "MEMR assay (right ear)": [
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "ipsi": "ipsi 4-45kHz"
+        },
+        "mode": "ipsi",
+        "ear": "right"
+      },
+      {
+        "paradigm": "memr_interleaved_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo"
+        ],
+        "mode_notes": {
+          "contra": "contra 4-45kHz"
+        },
+        "mode": "contra",
+        "ear": "right"
+      },
+      {
+        "paradigm": "memr_sweep_click",
+        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "plugins": [
+          "memr_microphone_signal_view",
+          "psivideo",
+          "memr_microphone_signal_fft_view"
+        ],
+        "mode_notes": {
+          "contra": "4-45kHz"
+        },
+        "mode": "contra",
+        "ear": "right"
+      }
+    ]
+  }
+}

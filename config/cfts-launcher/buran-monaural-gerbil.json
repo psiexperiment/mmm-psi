@@ -2,25 +2,20 @@
   "ear": "left",
   "logging_level": "info",
   "starship_config": {
-    "A": {
-      "ear": "either",
-      "gain": 40,
-      "calibration": "MMM3"
+    "starship_A": {
+      "ear": "either"
     },
-    "B": {
-      "ear": "not used",
-      "gain": 40,
-      "calibration": "MMM0"
+    "starship_B": {
+      "ear": "not used"
     }
   },
-  "record_cal_mic": true,
-  "cal_mic_config": {
-    "gain": 20,
-    "starship": "A",
-    "microphone": "GRAS-40DP"
+  "speaker_config": {
+    "speaker_A": {
+      "ear": "not used"
+    }
   },
   "input_amp_config": {
-    "input_name": "grass",
+    "input_name": "amplifier_1",
     "gain": 50000.0,
     "freq_lb": 10,
     "freq_ub": 10000.0
@@ -34,7 +29,9 @@
     "pre-histology",
     "pilot"
   ],
-  "current_sequence_name": "New",
+  "current_sequence_name": "Pilot",
+  "record_body_temperature": true,
+  "swap_outputs": false,
   "experiment_sequence": [
     {
       "paradigm": "inear_speaker_calibration_chirp",
@@ -113,6 +110,14 @@
       "mode_notes": {
         "run": ""
       }
+    },
+    {
+      "paradigm": "mlr_llr_io_click",
+      "preference": "Gerbil.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {}
     }
   ],
   "monitor_sequence": [
@@ -126,7 +131,7 @@
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Ferret - conventional.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -152,6 +157,21 @@
       "mode_notes": {
         "run": ""
       }
+    },
+    {
+      "paradigm": "mlr_llr_io_click",
+      "preference": "Gerbil.preferences",
+      "plugins": [
+        "eeg_view",
+        "eeg_fft_view"
+      ],
+      "mode_notes": {}
+    },
+    {
+      "paradigm": "turntable_monitor",
+      "preference": "Mouse - conventional.preferences",
+      "plugins": [],
+      "mode_notes": {}
     }
   ],
   "sequences": {
@@ -185,52 +205,9 @@
         "ear": "selected"
       },
       {
-        "paradigm": "dpgram",
-        "preference": "",
-        "plugins": [
-          "microphone_fft_view"
-        ],
-        "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
-      }
-    ],
-    "New": [
-      {
-        "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Gerbil - conventional.preferences",
-        "plugins": [],
-        "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
-      },
-      {
-        "paradigm": "dpoae_io",
-        "preference": "Gerbil - conventional (2800 to 32000 Hz).preferences",
-        "plugins": [
-          "microphone_fft_view"
-        ],
-        "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
-      },
-      {
-        "paradigm": "abr_io",
-        "preference": "Gerbil - interleaved ramp.preferences",
-        "plugins": [
-          "eeg_view"
-        ],
-        "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
-      },
-      {
         "paradigm": "efr_ram_epoch",
         "preference": "Gerbil - 2 and 8 kHz - sequential.preferences",
-        "plugins": [
-          "eeg_view",
-          "microphone_fft_view"
-        ],
+        "plugins": [],
         "mode_notes": {},
         "mode": "run",
         "ear": "selected"

@@ -1,0 +1,54 @@
+{
+  "monitor_input_sensors": {
+    "amplifier_1": {
+      "name": "",
+      "gain": 0.0,
+      "device_type": "Unity",
+      "sensitivity": 1.0
+    },
+    "amplifier_2": {
+      "name": "",
+      "gain": 0.0,
+      "device_type": "Unity",
+      "sensitivity": 1.0
+    },
+    "microphone_calibration": {
+      "name": "GRAS-46DP-1",
+      "gain": 20.0,
+      "device_type": "Meas. Mic.",
+      "sensitivity": 1.0
+    },
+    "output_monitor": {
+      "name": "",
+      "gain": 0.0,
+      "device_type": "Unity",
+      "sensitivity": 1.0
+    },
+    "starship_A_microphone": {
+      "name": "MMM3",
+      "gain": 40.0,
+      "device_type": "Starship",
+      "sensitivity": 1.0
+    },
+    "starship_B_microphone": {
+      "name": "MMM0",
+      "gain": 40.0,
+      "device_type": "Starship",
+      "sensitivity": 1.0
+    },
+    "temperature_channel": {
+      "name": "",
+      "gain": 0.0,
+      "device_type": "Unity",
+      "sensitivity": 1.0
+    }
+  },
+  "output_sensors": {
+    "speaker_A": {
+      "name": "Reiss",
+      "gain": 0.0,
+      "device_type": "Speaker",
+      "sensitivity": 1.0
+    }
+  }
+}
