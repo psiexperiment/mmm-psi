@@ -22,6 +22,16 @@ dock_layout:
         maximized: false
         name: sam_efr_tone_calibration.result
         type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
       position: left
       type: dockbar
     floating: false
@@ -86,7 +96,7 @@ dock_layout:
         orientation: vertical
         sizes:
         - 90
-        - 116
+        - 143
         - 286
         - 62
         - 278
@@ -102,50 +112,25 @@ dock_layout:
           maximized: false
           name: eeg_view_container
           type: item
-        - index: 1
-          items:
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: eeg_fft_container
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: mic_segment_fft_container
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: microphone_fft_view_container
-            type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
           maximized: false
-          tab_position: top
-          type: tab
+          name: microphone_fft_view_container
+          type: item
         orientation: vertical
         sizes:
-        - 278
-        - 569
+        - 287
+        - 587
         type: split
       orientation: horizontal
       sizes:
-      - 420
-      - 661
+      - 453
+      - 628
       type: split
     linked: false
     maximized: false
@@ -155,7 +140,7 @@ geometry:
 - -2
 - 31
 - 1142
-- 955
+- 982
 toolbars:
   psi.base_controller.toolbar:
     dock_area: top

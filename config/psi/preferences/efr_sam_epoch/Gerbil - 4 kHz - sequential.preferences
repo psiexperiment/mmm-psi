@@ -6,7 +6,7 @@ context:
         expression: 'True'
         rove: false
       averages:
-        expression: '128'
+        expression: '512'
         rove: false
     digital_filter_settings:
       digital_filter:
@@ -68,6 +68,8 @@ context:
       - fm
       order: descending
       settings:
+      - fc: 4000
+        fm: 40
       - fc: 4000
         fm: 110
       - fc: 4000
