@@ -62,11 +62,11 @@ dock_layout:
           type: item
         orientation: vertical
         sizes:
-        - 85
-        - 225
-        - 119
-        - 154
-        - 402
+        - 64
+        - 170
+        - 89
+        - 116
+        - 298
         type: split
       - index: 0
         items:
@@ -95,34 +95,34 @@ dock_layout:
         type: tab
       orientation: horizontal
       sizes:
-      - 568
-      - 724
+      - 485
+      - 618
       type: split
     linked: false
     maximized: false
     type: area
   type: dock
 geometry:
-- 590
-- 130
-- 1327
-- 1103
+- 351
+- 139
+- 1138
+- 860
 toolbars:
   hw_ao.QueuedEpochOutputManifest.toolbar:
     dock_area: top
     floating: false
     orientation: horizontal
-    x: 67
-    y: 21
+    x: 70
+    y: 22
   psi.base_controller.toolbar:
     dock_area: top
     floating: false
     orientation: horizontal
-    x: 160
-    y: 21
+    x: 167
+    y: 22
   tone_validate.toolbar:
     dock_area: top
     floating: false
     orientation: horizontal
     x: 0
-    y: 21
+    y: 22
