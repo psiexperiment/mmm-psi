@@ -12,6 +12,16 @@ dock_layout:
         maximized: false
         name: event_log
         type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: experiment_status
+        type: item
       position: left
       type: dockbar
     floating: false
@@ -24,32 +34,16 @@ dock_layout:
       items:
       - items:
         - items:
-          - items:
-            - floating: false
-              geometry:
-              - -1
-              - -1
-              - -1
-              - -1
-              linked: false
-              maximized: false
-              name: experiment_status
-              type: item
-            - floating: false
-              geometry:
-              - -1
-              - -1
-              - -1
-              - -1
-              linked: false
-              maximized: false
-              name: hardware_settings
-              type: item
-            orientation: vertical
-            sizes:
-            - 56
-            - 89
-            type: split
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: hardware_settings
+            type: item
           - floating: false
             geometry:
             - -1
@@ -62,8 +56,8 @@ dock_layout:
             type: item
           orientation: horizontal
           sizes:
-          - 574
-          - 335
+          - 445
+          - 464
           type: split
         - floating: false
           geometry:
@@ -77,8 +71,8 @@ dock_layout:
           type: item
         orientation: vertical
         sizes:
-        - 150
-        - 357
+        - 89
+        - 418
         type: split
       - floating: false
         geometry:
@@ -100,8 +94,8 @@ dock_layout:
     type: area
   type: dock
 geometry:
-- -959
-- 306
+- 129
+- 209
 - 1554
 - 615
 toolbars:

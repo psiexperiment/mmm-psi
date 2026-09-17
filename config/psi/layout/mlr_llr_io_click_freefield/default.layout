@@ -32,16 +32,31 @@ dock_layout:
     - -1
     item:
       items:
-      - floating: false
-        geometry:
-        - -1
-        - -1
-        - -1
-        - -1
-        linked: false
+      - index: 0
+        items:
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: eeg_view_container
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: monitor_inputs_view_time_plot_container
+          type: item
         maximized: false
-        name: eeg_view_container
-        type: item
+        tab_position: top
+        type: tab
       - items:
         - items:
           - floating: false
@@ -110,43 +125,6 @@ dock_layout:
       sizes:
       - 334
       - 566
-      type: split
-    linked: false
-    maximized: false
-    type: area
-  - dock_bars: []
-    floating: true
-    geometry:
-    - 1216
-    - 81
-    - 629
-    - 775
-    item:
-      items:
-      - floating: false
-        geometry:
-        - -1
-        - -1
-        - -1
-        - -1
-        linked: false
-        maximized: false
-        name: monitor_inputs_view_time_plot_container
-        type: item
-      - floating: false
-        geometry:
-        - -1
-        - -1
-        - -1
-        - -1
-        linked: false
-        maximized: false
-        name: monitor_inputs_view_fft_plot_container
-        type: item
-      orientation: vertical
-      sizes:
-      - 269
-      - 464
       type: split
     linked: false
     maximized: false

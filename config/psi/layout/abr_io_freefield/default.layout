@@ -99,16 +99,42 @@ dock_layout:
     linked: false
     maximized: false
     type: area
-  - floating: true
+  - dock_bars: []
+    floating: true
     geometry:
     - 985
     - 80
     - 876
     - 317
+    item:
+      index: 1
+      items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: eeg_view_container
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: monitor_inputs_view_time_plot_container
+        type: item
+      maximized: false
+      tab_position: top
+      type: tab
     linked: false
     maximized: false
-    name: eeg_view_container
-    type: item
+    type: area
   type: dock
 geometry:
 - 109

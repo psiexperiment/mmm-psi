@@ -10,7 +10,7 @@ dock_layout:
         - -1
         linked: false
         maximized: false
-        name: abr_tone_calibration.result
+        name: event_log
         type: item
       - floating: false
         geometry:
@@ -22,6 +22,16 @@ dock_layout:
         maximized: false
         name: inear_calibration
         type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: abr_tone_calibration.result
+        type: item
       position: left
       type: dockbar
     floating: false
@@ -32,76 +42,7 @@ dock_layout:
     - -1
     item:
       items:
-      - floating: false
-        geometry:
-        - -1
-        - -1
-        - -1
-        - -1
-        linked: false
-        maximized: false
-        name: eeg_view_container
-        type: item
       - items:
-        - items:
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: experiment_status
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: acquisition
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: default.selector
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: hardware_settings
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: target
-            type: item
-          orientation: vertical
-          sizes:
-          - 158
-          - 143
-          - 162
-          - 116
-          - 89
-          type: split
         - floating: false
           geometry:
           - -1
@@ -110,54 +51,96 @@ dock_layout:
           - -1
           linked: false
           maximized: false
-          name: .EpochTimeContainer
+          name: experiment_status
           type: item
-        orientation: horizontal
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: acquisition
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: default.selector
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: hardware_settings
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: target
+          type: item
+        orientation: vertical
         sizes:
-        - 496
-        - 587
+        - 174
+        - 158
+        - 179
+        - 158
+        - 158
         type: split
-      orientation: vertical
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: .EpochTimeContainer
+        type: item
+      orientation: horizontal
       sizes:
-      - 212
-      - 688
+      - 496
+      - 573
       type: split
     linked: false
     maximized: false
     type: area
-  - dock_bars: []
-    floating: true
+  - floating: true
     geometry:
-    - 1342
-    - 400
-    - 498
-    - 513
-    item:
-      floating: false
-      geometry:
-      - -1
-      - -1
-      - -1
-      - -1
-      linked: false
-      maximized: false
-      name: eeg_fft_view_container
-      type: item
+    - 882
+    - 73
+    - 860
+    - 269
     linked: false
     maximized: false
-    type: area
+    name: eeg_view_container
+    type: item
   type: dock
 geometry:
-- 260
-- 31
-- 1144
-- 1008
+- 404
+- 89
+- 1130
+- 950
 toolbars:
   abr_io.abr_io.tone.toolbar:
     dock_area: top
     floating: false
     orientation: horizontal
-    x: 94
+    x: 0
     y: 22
   psi.base_controller.toolbar:
     dock_area: top
@@ -169,5 +152,5 @@ toolbars:
     dock_area: top
     floating: false
     orientation: horizontal
-    x: 0
+    x: 81
     y: 22
