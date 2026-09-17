@@ -9,6 +9,7 @@ import numpy as np
 from psi.controller.engines.nidaq import (connect_trigger,
                                           NIDAQEngine,
                                           NIDAQHardwareAIChannel,
+                                          NIDAQHardwareAIChannelIEPE,
                                           NIDAQHardwareAOChannel,
                                           NIDAQHardwareAOChannel4461,
                                           NIDAQHardwareCIAngPosEncoderChannel)
@@ -67,19 +68,20 @@ enamldef IOManifest(PluginManifest): manifest:
                 unit = 'V'
                 supported_devices = ['input_amplifier']
 
-            NIDAQHardwareAIChannel:
-                label = 'Amplifier 2'
-                name = 'amplifier_2'
+            NIDAQHardwareAIChannelIEPE:
+                label = 'Monitor Microphone'
+                name = 'microphone_monitor'
                 channel = 'PXI1Slot7/ai1'
                 fs = 100e3
                 reference_clock = 'PXI_Clk10'
                 expected_range = (-10, 10)
                 dtype = 'float64'
                 terminal_mode = 'pseudodifferential'
-                terminal_coupling = 'DC'
+                terminal_coupling = 'AC'
                 unit = 'V'
-                supported_devices = ['input_amplifier']
-
+                supported_devices = ['measurement_microphone', 'generic_microphone']
+                excitation_source = 'internal'
+                excitation_current = 4e-3
 
         ########################################################
         # Starship A plus calibration mic.

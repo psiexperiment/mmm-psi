@@ -16,8 +16,8 @@
   },
   "input_amp_config": {
     "input_name": "amplifier_1",
-    "gain": 50000.0,
-    "freq_lb": 10,
+    "gain": 10000.0,
+    "freq_lb": 1,
     "freq_ub": 10000.0
   },
   "standard_notes": [
@@ -39,7 +39,8 @@
       "plugins": [],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "dpoae_io",
@@ -49,7 +50,8 @@
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "dpgram",
@@ -59,7 +61,8 @@
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "abr_io",
@@ -69,7 +72,8 @@
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "abr_io",
@@ -79,7 +83,8 @@
       ],
       "mode_notes": {
         "run": "4 kHz"
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "abr_io_click",
@@ -87,29 +92,32 @@
       "plugins": [
         "eeg_view"
       ],
-      "mode_notes": {}
+      "mode_notes": {},
+      "monitor_input_config": {}
     },
     {
       "paradigm": "efr_sam_epoch",
       "preference": "Gerbil - 4 kHz - sequential.preferences",
       "plugins": [
-        "eeg_view",
-        "microphone_fft_view"
+        "microphone_fft_view",
+        "eeg_view"
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "efr_ram_epoch",
       "preference": "Gerbil - 2 and 8 kHz - sequential.preferences",
       "plugins": [
-        "eeg_view",
-        "microphone_fft_view"
+        "microphone_fft_view",
+        "eeg_view"
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "mlr_llr_io_click",
@@ -117,7 +125,8 @@
       "plugins": [
         "eeg_view"
       ],
-      "mode_notes": {}
+      "mode_notes": {},
+      "monitor_input_config": {}
     }
   ],
   "monitor_sequence": [
@@ -127,7 +136,8 @@
       "plugins": [],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
@@ -135,18 +145,19 @@
       "plugins": [],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "abr_io",
       "preference": "Gerbil - 4 kHz conventional.preferences",
       "plugins": [
-        "eeg_view",
-        "eeg_fft_view"
+        "eeg_view"
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "dpoae_io",
@@ -156,22 +167,24 @@
       ],
       "mode_notes": {
         "run": ""
-      }
+      },
+      "monitor_input_config": {}
     },
     {
       "paradigm": "mlr_llr_io_click",
       "preference": "Gerbil.preferences",
       "plugins": [
-        "eeg_view",
-        "eeg_fft_view"
+        "eeg_view"
       ],
-      "mode_notes": {}
+      "mode_notes": {},
+      "monitor_input_config": {}
     },
     {
       "paradigm": "turntable_monitor",
       "preference": "Mouse - conventional.preferences",
       "plugins": [],
-      "mode_notes": {}
+      "mode_notes": {},
+      "monitor_input_config": {}
     }
   ],
   "sequences": {
@@ -181,18 +194,20 @@
         "preference": "Gerbil - conventional.preferences",
         "plugins": [],
         "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Gerbil - conventional (500 to 16000 Hz).preferences",
+        "preference": "Gerbil - conventional (2800 to 32000 Hz).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
         "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
       },
       {
         "paradigm": "abr_io",
@@ -201,16 +216,72 @@
           "eeg_view"
         ],
         "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
-      },
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      }
+    ],
+    "Central Gain Pilot": [
       {
-        "paradigm": "efr_ram_epoch",
-        "preference": "Gerbil - 2 and 8 kHz - sequential.preferences",
+        "paradigm": "inear_speaker_calibration_chirp",
+        "preference": "Gerbil - conventional.preferences",
         "plugins": [],
         "mode_notes": {},
-        "mode": "run",
-        "ear": "selected"
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      },
+      {
+        "paradigm": "dpoae_io",
+        "preference": "Gerbil - conventional (2800 to 32000 Hz).preferences",
+        "plugins": [
+          "microphone_fft_view"
+        ],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {
+          "starship_A_microphone": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
+      },
+      {
+        "paradigm": "abr_io",
+        "preference": "Gerbil - interleaved ramp.preferences",
+        "plugins": [
+          "eeg_view"
+        ],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {
+          "starship_A_microphone": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
+      },
+      {
+        "paradigm": "efr_sam_epoch",
+        "preference": "Gerbil - 4 kHz - sequential.preferences",
+        "plugins": [
+          "microphone_fft_view",
+          "eeg_view"
+        ],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {
+          "starship_A_microphone": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
       }
     ]
   }

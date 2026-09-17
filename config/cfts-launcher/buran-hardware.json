@@ -41,11 +41,17 @@
       "gain": 0.0,
       "device_type": "Unity",
       "sensitivity": 1.0
+    },
+    "microphone_monitor": {
+      "name": "GRAS-130D20-23158",
+      "gain": 0.0,
+      "device_type": "Meas. Mic.",
+      "sensitivity": 1.0
     }
   },
   "output_sensors": {
     "speaker_A": {
-      "name": "Reiss",
+      "name": "Peerless PLS-P830983",
       "gain": 0.0,
       "device_type": "Speaker",
       "sensitivity": 1.0
