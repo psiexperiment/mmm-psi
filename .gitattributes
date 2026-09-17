@@ -1,0 +1,11 @@
+# psi writes .layout and .preferences from Python, so they pick up whatever
+# line ending the host platform uses (CRLF on the Windows rigs). Normalize
+# them to LF in the repo regardless of a contributor's core.autocrlf setting,
+# and check them out as LF so every rig sees the same bytes.
+*.layout        text eol=lf
+*.preferences   text eol=lf
+
+# Hand-edited sources: normalize in the repo, native endings in the worktree.
+*.enaml         text
+*.py            text
+*.json          text
