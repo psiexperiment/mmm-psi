@@ -22,6 +22,16 @@ dock_layout:
         maximized: false
         name: ram_efr_tone_calibration.result
         type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
       position: left
       type: dockbar
     floating: false
@@ -87,9 +97,9 @@ dock_layout:
         sizes:
         - 90
         - 286
-        - 56
+        - 62
         - 278
-        - 116
+        - 143
         type: split
       - items:
         - floating: false
@@ -102,50 +112,25 @@ dock_layout:
           maximized: false
           name: eeg_view_container
           type: item
-        - index: 2
-          items:
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: eeg_fft_container
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: mic_segment_fft_container
-            type: item
-          - floating: false
-            geometry:
-            - -1
-            - -1
-            - -1
-            - -1
-            linked: false
-            maximized: false
-            name: microphone_fft_view_container
-            type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
           maximized: false
-          tab_position: top
-          type: tab
+          name: microphone_fft_view_container
+          type: item
         orientation: vertical
         sizes:
-        - 272
-        - 569
+        - 283
+        - 591
         type: split
       orientation: horizontal
       sizes:
-      - 420
-      - 687
+      - 453
+      - 654
       type: split
     linked: false
     maximized: false
@@ -155,7 +140,7 @@ geometry:
 - 136
 - 62
 - 1168
-- 949
+- 982
 toolbars:
   psi.base_controller.toolbar:
     dock_area: top

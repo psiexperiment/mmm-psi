@@ -25,7 +25,7 @@
     "pre-histology",
     "pilot"
   ],
-  "current_sequence_name": "",
+  "current_sequence_name": "Central gain pilot",
   "record_body_temperature": false,
   "swap_outputs": false,
   "experiment_sequence": [
@@ -33,6 +33,7 @@
       "paradigm": "mlr_llr_io_click_freefield",
       "preference": "gerbil - 60 to 100 dB SPL.preferences",
       "plugins": [
+        "psivideo",
         "eeg_view"
       ],
       "mode_notes": {},
@@ -48,6 +49,7 @@
       "paradigm": "mlr_llr_io_tone_freefield",
       "preference": "gerbil - standard.preferences",
       "plugins": [
+        "psivideo",
         "eeg_view"
       ],
       "mode_notes": {},
@@ -63,6 +65,7 @@
       "paradigm": "abr_io_freefield",
       "preference": "gerbil - standard.preferences",
       "plugins": [
+        "psivideo",
         "eeg_view"
       ],
       "mode_notes": {},
@@ -78,6 +81,7 @@
       "paradigm": "abr_io_click_freefield",
       "preference": "Gerbil - conventional.preferences",
       "plugins": [
+        "psivideo",
         "eeg_view"
       ],
       "mode_notes": {},
@@ -93,6 +97,7 @@
       "paradigm": "efr_sam_epoch_freefield",
       "preference": "Gerbil - 4 kHz.preferences",
       "plugins": [
+        "psivideo",
         "eeg_view"
       ],
       "mode_notes": {},
@@ -139,5 +144,62 @@
       "monitor_input_config": {}
     }
   ],
-  "sequences": {}
+  "sequences": {
+    "Central gain pilot": [
+      {
+        "paradigm": "mlr_llr_io_click_freefield",
+        "preference": "gerbil - 60 to 100 dB SPL.preferences",
+        "plugins": [
+          "eeg_view",
+          "psivideo"
+        ],
+        "mode_notes": {},
+        "mode": "freefield",
+        "ear": "selected",
+        "monitor_input_config": {
+          "microphone_monitor": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
+      },
+      {
+        "paradigm": "abr_io_freefield",
+        "preference": "gerbil - 1 to 16 kHz in octave steps conventional ordering.preferences",
+        "plugins": [
+          "eeg_view",
+          "psivideo"
+        ],
+        "mode_notes": {},
+        "mode": "freefield",
+        "ear": "selected",
+        "monitor_input_config": {
+          "microphone_monitor": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
+      },
+      {
+        "paradigm": "efr_sam_epoch_freefield",
+        "preference": "Gerbil - 4 kHz.preferences",
+        "plugins": [
+          "psivideo",
+          "eeg_view"
+        ],
+        "mode_notes": {},
+        "mode": "freefield",
+        "ear": "selected",
+        "monitor_input_config": {
+          "microphone_monitor": {
+            "plot_time": false,
+            "plot_fft": false,
+            "save": true
+          }
+        }
+      }
+    ]
+  }
 }

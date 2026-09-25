@@ -11,7 +11,7 @@ context:
         rove: false
         selected: absolute value
       reject_threshold:
-        expression: '0.15'
+        expression: '0.25'
         rove: false
     averaging:
       averages:
@@ -34,10 +34,10 @@ context:
         expression: 'True'
         rove: false
       digital_highpass:
-        expression: '2'
+        expression: '300'
         rove: false
       digital_lowpass:
-        expression: '100'
+        expression: '3000'
         rove: false
     target:
       target_click_level:

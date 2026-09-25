@@ -97,7 +97,7 @@
     },
     {
       "paradigm": "efr_sam_epoch",
-      "preference": "Gerbil - 4 kHz - sequential.preferences",
+      "preference": "",
       "plugins": [
         "microphone_fft_view",
         "eeg_view"
@@ -219,6 +219,24 @@
         "mode": "either",
         "ear": "selected",
         "monitor_input_config": {}
+      },
+      {
+        "paradigm": "efr_ram_epoch",
+        "preference": "Gerbil - 4 kHz, 1024 Hz FM.preferences",
+        "plugins": [],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      },
+      {
+        "paradigm": "efr_sam_epoch",
+        "preference": "Gerbil - 4 kHz (1024 Hz FM).preferences",
+        "plugins": [],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
       }
     ],
     "Central Gain Pilot": [
@@ -267,7 +285,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Gerbil - 4 kHz - sequential.preferences",
+        "preference": "Gerbil - 4 kHz (1000 Hz FM).preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"

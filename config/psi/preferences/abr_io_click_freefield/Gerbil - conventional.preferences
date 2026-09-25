@@ -11,7 +11,7 @@ context:
         rove: false
         selected: absolute value
       reject_threshold:
-        expression: '2.5'
+        expression: '0.25'
         rove: false
     averaging:
       averages:

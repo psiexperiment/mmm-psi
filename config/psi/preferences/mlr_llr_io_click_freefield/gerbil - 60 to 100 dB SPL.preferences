@@ -11,11 +11,11 @@ context:
         rove: false
         selected: absolute value
       reject_threshold:
-        expression: '1.5'
+        expression: '0.25'
         rove: false
     averaging:
       averages:
-        expression: '512'
+        expression: '1024'
         rove: false
       click_duration:
         expression: 100e-6
@@ -34,10 +34,10 @@ context:
         expression: 'True'
         rove: false
       digital_highpass:
-        expression: '2'
+        expression: '300'
         rove: false
       digital_lowpass:
-        expression: '100'
+        expression: '3000'
         rove: false
     target:
       target_click_level:
@@ -54,8 +54,8 @@ context:
           start: 60.0
           step: 20.0
 eeg_view_vb:
-  y_max: 0.2
-  y_min: -0.2
+  y_max: 1.4716095216191163
+  y_min: -1.7278603604368084
 erp_waterfall_viewbox:
   y_max: 5.0
   y_min: -5.0
