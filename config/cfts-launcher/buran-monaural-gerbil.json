@@ -97,7 +97,7 @@
     },
     {
       "paradigm": "efr_sam_epoch",
-      "preference": "Gerbil - 4 kHz x 1024 Hz mod.preferences",
+      "preference": "Gerbil - 4 kHz x 1024 Hz mod - 512 avg.preferences",
       "plugins": [
         "eeg_view",
         "microphone_fft_view"
@@ -206,7 +206,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Gerbil - 4 kHz x 1024 Hz mod.preferences",
+        "preference": "Gerbil - 4 kHz x 1024 Hz mod - 512 avg.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "either",

@@ -95,7 +95,7 @@
     },
     {
       "paradigm": "efr_sam_epoch_freefield",
-      "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod.preferences",
+      "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod - 512 avg.preferences",
       "plugins": [
         "eeg_view",
         "psivideo"
@@ -184,7 +184,7 @@
       },
       {
         "paradigm": "efr_sam_epoch_freefield",
-        "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod.preferences",
+        "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod - 512 avg.preferences",
         "plugins": [
           "eeg_view",
           "psivideo"

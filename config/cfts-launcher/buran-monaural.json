@@ -66,7 +66,7 @@
     },
     {
       "paradigm": "efr_sam_epoch",
-      "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
+      "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod - 128 avg.preferences",
       "plugins": [
         "microphone_fft_view",
         "eeg_view"
@@ -77,7 +77,7 @@
     },
     {
       "paradigm": "efr_ram_epoch",
-      "preference": "Mouse - 16 kHz x 1000 Hz mod.preferences",
+      "preference": "Mouse - 16 kHz x 1000 Hz mod - 128 avg.preferences",
       "plugins": [
         "microphone_fft_view",
         "eeg_view"
@@ -196,7 +196,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod - 128 avg.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -207,7 +207,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod - 128 avg.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -290,7 +290,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod - 128 avg.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -301,7 +301,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod - 128 avg.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -446,7 +446,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - 16 kHz x 1000 Hz mod.preferences",
+        "preference": "Mouse - 16 kHz x 1000 Hz mod - 128 avg.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
