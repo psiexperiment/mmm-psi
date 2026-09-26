@@ -22,13 +22,13 @@
   "experiment_sequence": [
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [],
       "mode_notes": {}
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - Trussell - interleaved ramp.preferences",
+      "preference": "Mouse - Trussell - 4-32 kHz (0p5 oct, int) - 0-90 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -38,19 +38,19 @@
   "monitor_sequence": [
     {
       "paradigm": "monitor",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [],
       "mode_notes": {}
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [],
       "mode_notes": {}
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - 16 kHz conventional.preferences",
+      "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -61,7 +61,7 @@
     "Hui": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -69,7 +69,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - Trussell - interleaved ramp.preferences",
+        "preference": "Mouse - Trussell - 4-32 kHz (0p5 oct, int) - 0-90 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],

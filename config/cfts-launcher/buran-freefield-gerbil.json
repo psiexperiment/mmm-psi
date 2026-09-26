@@ -31,10 +31,10 @@
   "experiment_sequence": [
     {
       "paradigm": "mlr_llr_io_click_freefield",
-      "preference": "gerbil - 60 to 100 dB SPL.preferences",
+      "preference": "Gerbil - 60-100 dB (20 dB) - 1024 avg.preferences",
       "plugins": [
-        "psivideo",
-        "eeg_view"
+        "eeg_view",
+        "psivideo"
       ],
       "mode_notes": {},
       "monitor_input_config": {
@@ -47,10 +47,10 @@
     },
     {
       "paradigm": "mlr_llr_io_tone_freefield",
-      "preference": "gerbil - standard.preferences",
+      "preference": "Gerbil - 4 kHz - 20-100 dB (20 dB) - 512 avg.preferences",
       "plugins": [
-        "psivideo",
-        "eeg_view"
+        "eeg_view",
+        "psivideo"
       ],
       "mode_notes": {},
       "monitor_input_config": {
@@ -63,10 +63,10 @@
     },
     {
       "paradigm": "abr_io_freefield",
-      "preference": "gerbil - standard.preferences",
+      "preference": "Gerbil - 1-16 kHz (1 oct, conv) - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
-        "psivideo",
-        "eeg_view"
+        "eeg_view",
+        "psivideo"
       ],
       "mode_notes": {},
       "monitor_input_config": {
@@ -79,10 +79,10 @@
     },
     {
       "paradigm": "abr_io_click_freefield",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Gerbil - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
-        "psivideo",
-        "eeg_view"
+        "eeg_view",
+        "psivideo"
       ],
       "mode_notes": {},
       "monitor_input_config": {
@@ -95,10 +95,10 @@
     },
     {
       "paradigm": "efr_sam_epoch_freefield",
-      "preference": "Gerbil - 4 kHz.preferences",
+      "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod.preferences",
       "plugins": [
-        "psivideo",
-        "eeg_view"
+        "eeg_view",
+        "psivideo"
       ],
       "mode_notes": {},
       "monitor_input_config": {
@@ -113,21 +113,21 @@
   "monitor_sequence": [
     {
       "paradigm": "turntable_monitor",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [],
       "mode_notes": {},
       "monitor_input_config": {}
     },
     {
       "paradigm": "monitor",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [],
       "mode_notes": {},
       "monitor_input_config": {}
     },
     {
       "paradigm": "mlr_llr_io_click_freefield",
-      "preference": "gerbil - check.preferences",
+      "preference": "Gerbil - 60-100 dB (20 dB) - 1024 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -136,7 +136,7 @@
     },
     {
       "paradigm": "abr_io_click_freefield",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Gerbil - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -148,7 +148,7 @@
     "Central gain pilot": [
       {
         "paradigm": "mlr_llr_io_click_freefield",
-        "preference": "gerbil - 60 to 100 dB SPL.preferences",
+        "preference": "Gerbil - 60-100 dB (20 dB) - 1024 avg.preferences",
         "plugins": [
           "eeg_view",
           "psivideo"
@@ -166,7 +166,7 @@
       },
       {
         "paradigm": "abr_io_freefield",
-        "preference": "gerbil - 1 to 16 kHz in octave steps conventional ordering.preferences",
+        "preference": "Gerbil - 1-16 kHz (1 oct, conv) - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view",
           "psivideo"
@@ -184,10 +184,10 @@
       },
       {
         "paradigm": "efr_sam_epoch_freefield",
-        "preference": "Gerbil - 4 kHz.preferences",
+        "preference": "Gerbil - 4 kHz x 40, 110, 1024 Hz mod.preferences",
         "plugins": [
-          "psivideo",
-          "eeg_view"
+          "eeg_view",
+          "psivideo"
         ],
         "mode_notes": {},
         "mode": "freefield",

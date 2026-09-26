@@ -28,7 +28,7 @@
   "experiment_sequence": [
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -36,7 +36,7 @@
     },
     {
       "paradigm": "dpoae_io",
-      "preference": "Mouse - conventional (25msec).preferences",
+      "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -46,7 +46,7 @@
     },
     {
       "paradigm": "dpgram",
-      "preference": "Mouse - conventional (25msec).preferences",
+      "preference": "Mouse - 5p6-45p2 kHz (0p125 oct) - 40, 55 dB.preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -56,7 +56,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - interleaved ramp.preferences",
+      "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -66,7 +66,7 @@
     },
     {
       "paradigm": "efr_sam_epoch",
-      "preference": "Mouse - sequential.preferences",
+      "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
       "plugins": [
         "microphone_fft_view",
         "eeg_view"
@@ -77,7 +77,7 @@
     },
     {
       "paradigm": "efr_ram_epoch",
-      "preference": "Mouse - 16 kHz at 1000 fm.preferences",
+      "preference": "Mouse - 16 kHz x 1000 Hz mod.preferences",
       "plugins": [
         "microphone_fft_view",
         "eeg_view"
@@ -88,7 +88,7 @@
     },
     {
       "paradigm": "abr_io_click",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - 32 kHz conventional.preferences",
+      "preference": "Mouse - 32 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -106,7 +106,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - 16 kHz conventional.preferences",
+      "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -118,7 +118,7 @@
   "monitor_sequence": [
     {
       "paradigm": "monitor",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -126,7 +126,7 @@
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -134,7 +134,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Mouse - 16 kHz conventional.preferences",
+      "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view",
         "eeg_fft_view"
@@ -145,7 +145,7 @@
     },
     {
       "paradigm": "dpoae_io",
-      "preference": "Mouse - 16 kHz check.preferences",
+      "preference": "Mouse - 16 kHz - 20-80 dB (20 dB) - check.preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -158,7 +158,7 @@
     "full assay (anesthetized)": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -166,7 +166,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -176,7 +176,7 @@
       },
       {
         "paradigm": "dpgram",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p125 oct) - 40, 55 dB.preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -186,7 +186,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - interleaved ramp.preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -196,7 +196,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Mouse - sequential.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -207,7 +207,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - sequential.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -218,7 +218,7 @@
       },
       {
         "paradigm": "abr_io_click",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -226,7 +226,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - 32 kHz conventional.preferences",
+        "preference": "Mouse - 32 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -238,7 +238,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - 16 kHz conventional.preferences",
+        "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -252,7 +252,7 @@
     "DPOAE, DPgram, ABR int, EFR assay (anesthetized)": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -260,7 +260,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -280,7 +280,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - interleaved ramp.preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -290,7 +290,7 @@
       },
       {
         "paradigm": "efr_sam_epoch",
-        "preference": "Mouse - sequential.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -301,7 +301,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - sequential.preferences",
+        "preference": "Mouse - 8, 16, 32 kHz x 110 Hz mod + 16, 32 kHz x 1000 Hz mod.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -312,7 +312,7 @@
       },
       {
         "paradigm": "abr_io_click",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -322,7 +322,7 @@
     "Extra ABR assay (anesthetized)": [
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - 32 kHz conventional.preferences",
+        "preference": "Mouse - 32 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -334,7 +334,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - 16 kHz conventional.preferences",
+        "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -348,7 +348,7 @@
     "DPOAE": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -356,7 +356,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -368,7 +368,7 @@
     "Click ABR": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -376,7 +376,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -396,7 +396,7 @@
       },
       {
         "paradigm": "abr_io_click",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -406,7 +406,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - 16 kHz conventional.preferences",
+        "preference": "Mouse - 16 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -418,7 +418,7 @@
     "AT assay": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -426,7 +426,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -436,7 +436,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - interleaved ramp.preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],
@@ -446,7 +446,7 @@
       },
       {
         "paradigm": "efr_ram_epoch",
-        "preference": "Mouse - 16 kHz at 1000 fm.preferences",
+        "preference": "Mouse - 16 kHz x 1000 Hz mod.preferences",
         "plugins": [
           "microphone_fft_view",
           "eeg_view"
@@ -459,7 +459,7 @@
     "AT + NE Assay": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [],
         "mode_notes": {},
         "mode": "run",
@@ -467,7 +467,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "microphone_fft_view"
         ],
@@ -477,7 +477,7 @@
       },
       {
         "paradigm": "abr_io",
-        "preference": "Mouse - interleaved ramp.preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
         "plugins": [
           "eeg_view"
         ],

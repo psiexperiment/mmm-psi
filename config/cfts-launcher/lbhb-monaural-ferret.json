@@ -28,7 +28,7 @@
   "experiment_sequence": [
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Gerbil - 50 Hz-32 kHz.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -36,7 +36,7 @@
     },
     {
       "paradigm": "dpoae_io",
-      "preference": "Gerbil - 4 kHz check.preferences",
+      "preference": "Gerbil - 4 kHz - 20-80 dB (20 dB) - check.preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -46,7 +46,7 @@
     },
     {
       "paradigm": "dpgram",
-      "preference": "Ferret - conventional DPgram (25msec).preferences",
+      "preference": "Ferret - 0p5-16 kHz (0p125 oct) - 40, 65 dB.preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -56,7 +56,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Ferret - interleaved ramp.preferences",
+      "preference": "Ferret - 2-16 kHz (0p5 oct, int) - 10-80 dB (10 dB) - 1024 avg.preferences",
       "plugins": [
         "eeg_view"
       ],
@@ -68,7 +68,7 @@
   "monitor_sequence": [
     {
       "paradigm": "monitor",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -76,7 +76,7 @@
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Gerbil - conventional.preferences",
+      "preference": "Gerbil - 50 Hz-32 kHz.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -84,7 +84,7 @@
     },
     {
       "paradigm": "abr_io",
-      "preference": "Gerbil - 4 kHz conventional.preferences",
+      "preference": "Gerbil - 4 kHz - 10-80 dB (5 dB) - 512 avg.preferences",
       "plugins": [
         "eeg_view",
         "eeg_fft_view"
@@ -95,7 +95,7 @@
     },
     {
       "paradigm": "dpoae_io",
-      "preference": "Gerbil - 4 kHz check.preferences",
+      "preference": "Gerbil - 4 kHz - 20-80 dB (20 dB) - check.preferences",
       "plugins": [
         "microphone_fft_view"
       ],

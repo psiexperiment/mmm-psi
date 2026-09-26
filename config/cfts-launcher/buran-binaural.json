@@ -23,7 +23,7 @@
   "experiment_sequence": [
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [
         "psivideo"
       ],
@@ -33,7 +33,7 @@
     },
     {
       "paradigm": "dpoae_io",
-      "preference": "Mouse - conventional (25msec).preferences",
+      "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
       "plugins": [
         "psivideo",
         "microphone_fft_view"
@@ -44,7 +44,7 @@
     },
     {
       "paradigm": "memr_interleaved_click",
-      "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
       "plugins": [
         "memr_microphone_signal_view",
         "psivideo"
@@ -56,7 +56,7 @@
     },
     {
       "paradigm": "memr_interleaved_click",
-      "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
       "plugins": [
         "memr_microphone_signal_view",
         "psivideo"
@@ -68,7 +68,7 @@
     },
     {
       "paradigm": "memr_simultaneous_chirp",
-      "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
       "plugins": [
         "memr_microphone_signal_view",
         "psivideo"
@@ -79,7 +79,7 @@
     },
     {
       "paradigm": "memr_simultaneous_chirp",
-      "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
       "plugins": [
         "memr_microphone_signal_view",
         "psivideo"
@@ -90,7 +90,7 @@
     },
     {
       "paradigm": "memr_sweep_click",
-      "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB sweep.preferences",
       "plugins": [
         "memr_microphone_signal_fft_view",
         "memr_microphone_signal_view",
@@ -102,7 +102,7 @@
     },
     {
       "paradigm": "memr_sweep_click",
-      "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+      "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB sweep.preferences",
       "plugins": [
         "memr_microphone_signal_fft_view",
         "memr_microphone_signal_view",
@@ -116,7 +116,7 @@
   "monitor_sequence": [
     {
       "paradigm": "turntable_monitor",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Standard.preferences",
       "plugins": [
         "psivideo"
       ],
@@ -126,7 +126,7 @@
     },
     {
       "paradigm": "inear_speaker_calibration_chirp",
-      "preference": "Mouse - conventional.preferences",
+      "preference": "Mouse - 250 Hz-50 kHz.preferences",
       "plugins": [],
       "mode_notes": {
         "run": ""
@@ -134,7 +134,7 @@
     },
     {
       "paradigm": "dual_dpoae_io",
-      "preference": "Mouse - 16 kHz check.preferences",
+      "preference": "Mouse - 16 kHz - 20-80 dB (20 dB) - check.preferences",
       "plugins": [
         "microphone_fft_view"
       ],
@@ -144,7 +144,7 @@
     },
     {
       "paradigm": "memr_interleaved_click",
-      "preference": "Mouse - 4 to 45 kHz elicitor check.preferences",
+      "preference": "Mouse - 4-45p2 kHz elicitor - 20-80 dB (20 dB) - check.preferences",
       "plugins": [
         "memr_microphone_signal_view",
         "psivideo"
@@ -159,7 +159,7 @@
     "pre-MEMR assay (awake)": [
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [
           "psivideo"
         ],
@@ -171,7 +171,7 @@
       },
       {
         "paradigm": "inear_speaker_calibration_chirp",
-        "preference": "Mouse - conventional.preferences",
+        "preference": "Mouse - 250 Hz-50 kHz.preferences",
         "plugins": [
           "psivideo"
         ],
@@ -183,7 +183,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "psivideo",
           "microphone_fft_view"
@@ -196,7 +196,7 @@
       },
       {
         "paradigm": "dpoae_io",
-        "preference": "Mouse - conventional (25msec).preferences",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
         "plugins": [
           "psivideo",
           "microphone_fft_view"
@@ -211,7 +211,7 @@
     "MEMR assay (awake)": [
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -224,7 +224,7 @@
       },
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -238,7 +238,7 @@
       },
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -252,7 +252,7 @@
       },
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -265,7 +265,7 @@
       },
       {
         "paradigm": "memr_simultaneous_chirp",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -278,7 +278,7 @@
       },
       {
         "paradigm": "memr_simultaneous_chirp",
-        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -291,7 +291,7 @@
       },
       {
         "paradigm": "memr_sweep_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB sweep.preferences",
         "plugins": [
           "memr_microphone_signal_fft_view",
           "memr_microphone_signal_view",
@@ -305,7 +305,7 @@
       },
       {
         "paradigm": "memr_sweep_click",
-        "preference": "Mouse - 22 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 22p6-45p2 kHz elicitor - 10-80 dB sweep.preferences",
         "plugins": [
           "memr_microphone_signal_fft_view",
           "memr_microphone_signal_view",
@@ -321,7 +321,7 @@
     "MEMR assay (right ear)": [
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -334,7 +334,7 @@
       },
       {
         "paradigm": "memr_interleaved_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB (5 dB).preferences",
         "plugins": [
           "memr_microphone_signal_view",
           "psivideo"
@@ -347,7 +347,7 @@
       },
       {
         "paradigm": "memr_sweep_click",
-        "preference": "Mouse - 4 to 45 kHz elicitor.preferences",
+        "preference": "Mouse - 4-45p2 kHz elicitor - 10-80 dB sweep.preferences",
         "plugins": [
           "memr_microphone_signal_fft_view",
           "memr_microphone_signal_view",
