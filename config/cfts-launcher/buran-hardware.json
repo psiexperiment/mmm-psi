@@ -56,5 +56,6 @@
       "device_type": "Speaker",
       "sensitivity": 1.0
     }
-  }
+  },
+  "output_monitor_wiring": "starship_A_primary"
 }
