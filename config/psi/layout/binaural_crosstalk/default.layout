@@ -1,0 +1,124 @@
+dock_layout:
+  items:
+  - dock_bars:
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: crosstalk_left_calibration.result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: inear_calibration
+        type: item
+      position: left
+      type: dockbar
+    floating: false
+    geometry:
+    - -1
+    - -1
+    - -1
+    - -1
+    item:
+      items:
+      - items:
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: experiment_status
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: crosstalk
+          type: item
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: hardware_settings
+          type: item
+        orientation: vertical
+        sizes:
+        - 143
+        - 287
+        - 176
+        type: split
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: crosstalk_container
+        type: item
+      orientation: horizontal
+      sizes:
+      - 506
+      - 907
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  type: dock
+geometry:
+- 220
+- 243
+- 1474
+- 719
+toolbars:
+  left_target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 0
+    y: 22
+  psi.base_controller.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 240
+    y: 22
+  right_target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 116
+    y: 22

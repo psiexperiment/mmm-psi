@@ -1,0 +1,128 @@
+{
+  "ear": "left",
+  "logging_level": "info",
+  "starship_config": {
+    "starship_A": {
+      "ear": "either"
+    },
+    "starship_B": {
+      "ear": "not used"
+    }
+  },
+  "speaker_config": {
+    "speaker_A": {
+      "ear": "not used"
+    }
+  },
+  "input_amp_config": {
+    "input_name": "amplifier_1",
+    "gain": 10000.0,
+    "freq_lb": 1,
+    "freq_ub": 10000.0
+  },
+  "standard_notes": [
+    ""
+  ],
+  "current_sequence_name": "Syt 3/7",
+  "record_body_temperature": true,
+  "swap_outputs": false,
+  "experiment_sequence": [
+    {
+      "paradigm": "dpoae_io",
+      "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
+      "plugins": [
+        "microphone_fft_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "abr_io",
+      "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "abr_adaptation",
+      "preference": "pilot 1.preferences",
+      "plugins": [
+        "eeg_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "binaural_crosstalk",
+      "preference": "",
+      "plugins": [],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "abr_bic_click",
+      "preference": "",
+      "plugins": [],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "moc_dpoae",
+      "preference": "",
+      "plugins": [],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    }
+  ],
+  "monitor_sequence": [
+    {
+      "paradigm": "monitor",
+      "preference": "Standard.preferences",
+      "plugins": [],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    },
+    {
+      "paradigm": "dpoae_io",
+      "preference": "Mouse - 16 kHz - 20-80 dB (20 dB) - check.preferences",
+      "plugins": [
+        "microphone_fft_view"
+      ],
+      "mode_notes": {},
+      "monitor_input_config": {}
+    }
+  ],
+  "sequences": {
+    "Syt 3/7": [
+      {
+        "paradigm": "dpoae_io",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct) - 10-80 dB (5 dB).preferences",
+        "plugins": [],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      },
+      {
+        "paradigm": "abr_io",
+        "preference": "Mouse - 5p6-45p2 kHz (0p5 oct, int) - 10-80 dB (5 dB) - 512 avg.preferences",
+        "plugins": [],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      },
+      {
+        "paradigm": "abr_adaptation",
+        "preference": "pilot 1.preferences",
+        "plugins": [],
+        "mode_notes": {},
+        "mode": "either",
+        "ear": "selected",
+        "monitor_input_config": {}
+      }
+    ]
+  }
+}

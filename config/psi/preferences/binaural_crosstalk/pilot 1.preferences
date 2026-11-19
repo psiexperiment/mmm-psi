@@ -1,0 +1,41 @@
+context:
+  meta: {}
+  parameters:
+    crosstalk_averaging:
+      crosstalk_averages:
+        expression: '256'
+        rove: false
+      crosstalk_criterion:
+        expression: '30'
+        rove: false
+      crosstalk_rate:
+        expression: '20'
+        rove: false
+    crosstalk_chirp:
+      crosstalk_chirp_duration:
+        expression: '0.02'
+        rove: false
+      crosstalk_end_frequency:
+        expression: '45000.0'
+        rove: false
+      crosstalk_level:
+        expression: '90'
+        rove: false
+      crosstalk_start_frequency:
+        expression: '4000.0'
+        rove: false
+    left_starship_settings:
+      left_output:
+        rove: false
+        selected: primary
+    right_starship_settings:
+      right_output:
+        rove: false
+        selected: primary
+  selectors: {}
+crosstalk_attenuation_viewbox:
+  y_max: 80.0
+  y_min: 0.0
+crosstalk_level_viewbox:
+  y_max: 0.5
+  y_min: -0.5

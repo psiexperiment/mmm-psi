@@ -1,0 +1,113 @@
+context:
+  meta:
+    settings:
+    - target_tone_frequency
+    - target_tone_level
+  parameters:
+    acquisition:
+      ordering:
+        rove: false
+        selected: conventional
+    artifact_reject:
+      detrend_mode:
+        rove: false
+        selected: Do not
+      reject_mode:
+        rove: false
+        selected: absolute value
+      reject_threshold:
+        expression: '2.5'
+        rove: false
+    averaging:
+      alternate_polarity:
+        expression: 'True'
+        rove: false
+      averages:
+        expression: '512'
+        rove: false
+      n_bursts:
+        expression: '30'
+        rove: false
+      rate:
+        expression: '100'
+        rove: false
+      sequence_pause:
+        expression: '5'
+        rove: false
+    digital_filter_settings:
+      digital_filter:
+        expression: 'True'
+        rove: false
+      digital_highpass:
+        expression: '300'
+        rove: false
+      digital_lowpass:
+        expression: '3000'
+        rove: false
+    inear_calibration:
+      calibration_gain:
+        expression: '-30'
+        rove: false
+    system_starship_settings:
+      system_output:
+        rove: false
+        selected: primary
+    target:
+      target_tone_burst_duration:
+        expression: 5e-3
+        rove: false
+      target_tone_burst_envelope:
+        rove: false
+        selected: cosine-squared
+      target_tone_burst_rise_time:
+        expression: '0.5e-3'
+        rove: false
+      target_tone_burst_start_time:
+        expression: '0.0'
+        rove: false
+      target_tone_burst_train_delay:
+        expression: '0'
+        rove: false
+      target_tone_burst_train_skip_n:
+        expression: '0'
+        rove: false
+      target_tone_burst_transform:
+        expression: None
+        rove: false
+      target_tone_frequency:
+        expression: '1000.0'
+        rove: true
+      target_tone_level:
+        expression: '60.0'
+        rove: true
+      target_tone_phase:
+        expression: '0'
+        rove: false
+      target_tone_polarity:
+        rove: false
+        selected: positive
+  selectors:
+    default:
+      context_item_order:
+      - target_tone_frequency
+      - target_tone_level
+      context_settings:
+        target_tone_frequency:
+          end: 16.0
+          sequence_type: range
+          start: 16.0
+          step: 1.0
+        target_tone_level:
+          end: 80.0
+          sequence_type: range
+          start: 80.0
+          step: 1.0
+eeg_view_vb:
+  y_max: 1.025608848350822
+  y_min: -0.740725333700246
+erp_burst_viewbox:
+  y_max: 0.09400976372802221
+  y_min: -0.18910928007164224
+erp_waterfall_viewbox:
+  y_max: 0.2235459325904347
+  y_min: -0.2892850270763525

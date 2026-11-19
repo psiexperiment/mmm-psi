@@ -1,0 +1,115 @@
+context:
+  meta: {}
+  parameters:
+    artifact_reject:
+      max_noise_floor:
+        expression: '30'
+        rove: false
+      max_turntable_speed:
+        expression: '0.5'
+        rove: false
+    elicitor:
+      elicitor_audiogram_weighting:
+        rove: false
+        selected: 'no'
+      elicitor_bandlimited_noise_polarity:
+        expression: '1'
+        rove: false
+      elicitor_fh:
+        expression: '40000.0'
+        rove: false
+      elicitor_fl:
+        expression: '4000.0'
+        rove: false
+      elicitor_level:
+        expression: '85'
+        rove: false
+      elicitor_max_equalize:
+        expression: '20'
+        rove: false
+    elicitor_noise:
+      elicitor_frozen:
+        expression: 'False'
+        rove: false
+      elicitor_seed:
+        expression: '1'
+        rove: false
+    hardware_settings:
+      turntable_radius:
+        expression: '8.5'
+        rove: false
+    inear_calibration:
+      calibration_gain:
+        expression: '-30'
+        rove: false
+    moc:
+      response_window:
+        expression: '0.25'
+        rove: false
+    primaries:
+      f2_f1_ratio:
+        expression: '1.2'
+        rove: false
+      f2_frequency:
+        expression: '16000'
+        rove: false
+      f2_level:
+        expression: '60'
+        rove: false
+      l1_l2_difference:
+        expression: '10'
+        rove: false
+    primary:
+      primary_tone_phase:
+        expression: '0'
+        rove: false
+      primary_tone_polarity:
+        rove: false
+        selected: positive
+      primary_tone_start_time:
+        expression: '0.0'
+        rove: false
+    secondary:
+      secondary_tone_phase:
+        expression: '0'
+        rove: false
+      secondary_tone_polarity:
+        rove: false
+        selected: positive
+      secondary_tone_start_time:
+        expression: '0.0'
+        rove: false
+    trial_timing:
+      baseline_duration:
+        expression: '10'
+        rove: false
+      elicitor_duration:
+        expression: '30'
+        rove: false
+      elicitor_onset_window:
+        expression: '6'
+        rove: false
+      elicitor_rise_time:
+        expression: '0.02'
+        rove: false
+      recovery_duration:
+        expression: '30'
+        rove: false
+      trial_n:
+        expression: '5'
+        rove: false
+  selectors: {}
+moc_dpoae_vb:
+  y_max: 40.0
+  y_min: -20.0
+moc_elicitor_calibration:
+  y_max: 160.0
+  y_min: 60.0
+moc_primary_vb:
+  y_max: 80.0
+  y_min: 40.0
+output.elicitor:
+  token_name: noise
+turntable_linear_velocity_view_mixin_vb:
+  y_max: 5.0
+  y_min: -5.0

@@ -1,0 +1,99 @@
+bic_left_click_calibration.psd:
+  y_max: 160.0
+  y_min: 60.0
+bic_left_click_calibration.waveform:
+  y_max: 160.0
+  y_min: 60.0
+bic_overlay_viewbox:
+  y_max: 5.0
+  y_min: -5.0
+bic_right_click_calibration.psd:
+  y_max: 160.0
+  y_min: 60.0
+bic_right_click_calibration.waveform:
+  y_max: 160.0
+  y_min: 60.0
+bic_viewbox:
+  y_max: 5.0
+  y_min: -5.0
+context:
+  meta:
+    settings:
+    - bic_level
+    - bic_itd
+  parameters:
+    acquisition:
+      ordering:
+        rove: false
+        selected: conventional
+    artifact_reject:
+      detrend_mode:
+        rove: false
+        selected: Constant
+      reject_mode:
+        rove: false
+        selected: absolute value
+      reject_threshold:
+        expression: '0.15'
+        rove: false
+    averaging:
+      alternate_polarity:
+        expression: 'True'
+        rove: false
+      averages:
+        expression: '512'
+        rove: false
+      rate:
+        expression: '40'
+        rove: false
+      rate_jitter_ms:
+        expression: '0'
+        rove: false
+    bic:
+      bic_click_duration:
+        expression: 100e-6
+        rove: false
+      bic_itd:
+        expression: '0'
+        rove: true
+      bic_level:
+        expression: '80'
+        rove: true
+    digital_filter_settings:
+      digital_filter:
+        expression: 'True'
+        rove: false
+      digital_highpass:
+        expression: '300'
+        rove: false
+      digital_lowpass:
+        expression: '3000'
+        rove: false
+    inear_calibration:
+      calibration_gain:
+        expression: '-30'
+        rove: false
+    left_starship_settings:
+      left_output:
+        rove: false
+        selected: primary
+    right_starship_settings:
+      right_output:
+        rove: false
+        selected: primary
+  selectors:
+    default:
+      context_item_order:
+      - bic_level
+      - bic_itd
+      context_settings:
+        bic_itd:
+          end: 1000.0
+          sequence_type: range
+          start: -1000.0
+          step: 250.0
+        bic_level:
+          end: 80.0
+          sequence_type: range
+          start: 80.0
+          step: 1.0

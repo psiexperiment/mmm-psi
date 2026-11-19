@@ -1,0 +1,219 @@
+dock_layout:
+  items:
+  - dock_bars:
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_right_click_calibration.psd_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_left_click_calibration.psd_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: inear_calibration
+        type: item
+      position: left
+      type: dockbar
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_right_click_calibration.waveform_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_left_click_calibration.waveform_result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_right_click_calibration.result
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: bic_left_click_calibration.result
+        type: item
+      position: top
+      type: dockbar
+    floating: false
+    geometry:
+    - -1
+    - -1
+    - -1
+    - -1
+    item:
+      items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: eeg_view_container
+        type: item
+      - items:
+        - items:
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: experiment_status
+            type: item
+          - index: 1
+            items:
+            - floating: false
+              geometry:
+              - -1
+              - -1
+              - -1
+              - -1
+              linked: false
+              maximized: false
+              name: hardware_settings
+              type: item
+            - floating: false
+              geometry:
+              - -1
+              - -1
+              - -1
+              - -1
+              linked: false
+              maximized: false
+              name: default.selector
+              type: item
+            maximized: false
+            tab_position: top
+            type: tab
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: acquisition
+            type: item
+          - floating: false
+            geometry:
+            - -1
+            - -1
+            - -1
+            - -1
+            linked: false
+            maximized: false
+            name: bic
+            type: item
+          orientation: vertical
+          sizes:
+          - 158
+          - 225
+          - 143
+          - 62
+          type: split
+        - floating: false
+          geometry:
+          - -1
+          - -1
+          - -1
+          - -1
+          linked: false
+          maximized: false
+          name: bic_container
+          type: item
+        orientation: horizontal
+        sizes:
+        - 535
+        - 863
+        type: split
+      orientation: vertical
+      sizes:
+      - 271
+      - 603
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  type: dock
+geometry:
+- 119
+- 31
+- 1459
+- 1008
+toolbars:
+  left_target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 0
+    y: 22
+  psi.base_controller.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 240
+    y: 22
+  right_target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 116
+    y: 22
