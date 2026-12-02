@@ -1,0 +1,51 @@
+context:
+  meta: {}
+  parameters:
+    digital_filter_settings:
+      digital_filter:
+        expression: 'True'
+        rove: false
+      digital_highpass:
+        expression: '300'
+        rove: false
+      digital_lowpass:
+        expression: '3000'
+        rove: false
+    trf:
+      trf_alternate_polarity:
+        expression: 'False'
+        rove: false
+      trf_level:
+        expression: '80'
+        rove: false
+      trf_playlist:
+        path: C:/Users/mmm/projects/LibriSpeech/playlist.csv
+        rove: false
+      trf_preload:
+        expression: 'False'
+        rove: false
+    trf_normalization_row:
+      trf_normalization:
+        rove: false
+        selected: RMS (active only)
+      trf_normalization_scope:
+        rove: false
+        selected: each file
+    trf_order_row:
+      trf_seed:
+        expression: '0'
+        rove: false
+      trf_shuffle:
+        expression: 'True'
+        rove: false
+    trf_silence_row:
+      trf_block_break:
+        expression: '0'
+        rove: false
+      trf_lead_in:
+        expression: '2'
+        rove: false
+      trf_trial_gap:
+        expression: '0'
+        rove: false
+  selectors: {}

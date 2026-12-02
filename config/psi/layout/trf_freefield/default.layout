@@ -1,0 +1,112 @@
+dock_layout:
+  items:
+  - dock_bars:
+    - items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: hardware_settings
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: event_log
+        type: item
+      position: left
+      type: dockbar
+    floating: false
+    geometry:
+    - -1
+    - -1
+    - -1
+    - -1
+    item:
+      items:
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: experiment_status
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: acquisition
+        type: item
+      - floating: false
+        geometry:
+        - -1
+        - -1
+        - -1
+        - -1
+        linked: false
+        maximized: false
+        name: trf
+        type: item
+      orientation: vertical
+      sizes:
+      - 116
+      - 62
+      - 214
+      type: split
+    linked: false
+    maximized: false
+    type: area
+  - floating: true
+    geometry:
+    - 1138
+    - 142
+    - 568
+    - 470
+    linked: false
+    maximized: false
+    name: monitor_inputs_view_fft_plot_container
+    type: item
+  - floating: true
+    geometry:
+    - 1110
+    - 474
+    - 487
+    - 483
+    linked: false
+    maximized: false
+    name: eeg_view_container
+    type: item
+  type: dock
+geometry:
+- 138
+- 131
+- 608
+- 505
+toolbars:
+  psi.base_controller.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 16
+    y: 22
+  target.QueuedEpochOutputManifest.toolbar:
+    dock_area: top
+    floating: false
+    orientation: horizontal
+    x: 0
+    y: 22

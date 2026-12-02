@@ -1,0 +1,138 @@
+context:
+  meta:
+    settings:
+    - target_forward_masking_gap
+    - target_masker_tone_level
+    - target_probe_tone_level
+  parameters:
+    acquisition:
+      ordering:
+        rove: false
+        selected: conventional
+    artifact_reject:
+      detrend_mode:
+        rove: false
+        selected: Do not
+      reject_mode:
+        rove: false
+        selected: absolute value
+      reject_threshold:
+        expression: '0.15'
+        rove: false
+    averaging:
+      alternate_polarity:
+        expression: 'True'
+        rove: false
+      averages:
+        expression: '512'
+        rove: false
+      include_probe_alone:
+        expression: 'True'
+        rove: false
+      rate:
+        expression: '1'
+        rove: false
+    digital_filter_settings:
+      digital_filter:
+        expression: 'True'
+        rove: false
+      digital_highpass:
+        expression: '300'
+        rove: false
+      digital_lowpass:
+        expression: '3000'
+        rove: false
+    inear_calibration:
+      calibration_gain:
+        expression: '-30'
+        rove: false
+    system_starship_settings:
+      system_output:
+        rove: false
+        selected: primary
+    target:
+      target_forward_masking_gap:
+        expression: '0.002'
+        rove: true
+      target_masker_duration:
+        expression: 100e-3
+        rove: false
+      target_masker_envelope:
+        rove: false
+        selected: cosine-squared
+      target_masker_rise_time:
+        expression: 1e-3
+        rove: false
+      target_masker_start_time:
+        expression: '0.0'
+        rove: false
+      target_masker_tone_frequency:
+        expression: 16e3
+        rove: false
+      target_masker_tone_level:
+        expression: '60.0'
+        rove: true
+      target_masker_tone_phase:
+        expression: '0'
+        rove: false
+      target_masker_tone_polarity:
+        rove: false
+        selected: positive
+      target_masker_transform:
+        expression: None
+        rove: false
+      target_probe_duration:
+        expression: 5e-3
+        rove: false
+      target_probe_envelope:
+        rove: false
+        selected: cosine-squared
+      target_probe_rise_time:
+        expression: '0.5e-3'
+        rove: false
+      target_probe_start_time:
+        expression: '0.0'
+        rove: false
+      target_probe_tone_frequency:
+        expression: target_masker_tone_frequency
+        rove: false
+      target_probe_tone_level:
+        expression: '60.0'
+        rove: true
+      target_probe_tone_phase:
+        expression: '0'
+        rove: false
+      target_probe_tone_polarity:
+        rove: false
+        selected: positive
+      target_probe_transform:
+        expression: None
+        rove: false
+  selectors:
+    default:
+      context_item_order:
+      - target_forward_masking_gap
+      - target_masker_tone_level
+      - target_probe_tone_level
+      context_settings:
+        target_forward_masking_gap:
+          sequence_type: list
+          values:
+          - 10.0
+          - 20.0
+          - 50.0
+          - 100.0
+          - 200.0
+        target_masker_tone_level:
+          end: 60.0
+          sequence_type: range
+          start: 60.0
+          step: 1.0
+        target_probe_tone_level:
+          end: 60.0
+          sequence_type: range
+          start: 60.0
+          step: 1.0
+erp_waterfall_viewbox:
+  y_max: 5.0
+  y_min: -5.0
